@@ -1,0 +1,2 @@
+-keep class com.bilakey.** { *; }
+-dontwarn org.json.**

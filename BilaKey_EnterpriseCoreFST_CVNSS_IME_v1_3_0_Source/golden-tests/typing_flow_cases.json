@@ -1,0 +1,31 @@
+[
+  {
+    "id": "FLOW_001",
+    "sequence": "dusx Space",
+    "expectedComposingBeforeBoundary": "dusx",
+    "expectedCandidateBeforeBoundary": "đước",
+    "expectedCommitted": "đước "
+  },
+  {
+    "id": "FLOW_002",
+    "sequence": "dusx Space Backspace Backspace",
+    "expectedFinalComposing": "dusx",
+    "expectedNoLongPressReopen": true
+  },
+  {
+    "id": "FLOW_003",
+    "sequence": "chuw Space wias Space",
+    "expectedCommitted": "chữ nghĩa "
+  },
+  {
+    "id": "FLOW_004",
+    "sequence": "chaol . homy nay",
+    "expectedCommittedPattern": "chào. Hôm nay"
+  },
+  {
+    "id": "FLOW_ALIAS_001",
+    "sequence": "duocx Space",
+    "expectedStrictCommitted": "duocx ",
+    "note": "Legacy spelling is not canonical CVNSS4.0; user may enable alias compatibility separately."
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "name": "BilaKey CVNSS One-Way Dictionary",
+  "version": "1.1.9",
+  "package": "com.bilakey",
+  "entries": 103021,
+  "sha256": "414abdfdaa9a1621880448f55780a53148e32b015d442146cff5c256e03d68b2",
+  "schema": "cvnss<TAB>unicode_cqn",
+  "runtime_policy": "dictionary-first, formula-fallback, raw composing until token boundary",
+  "attribution": "Dựa theo quy tắc CVNSS4.0 của hai tác giả Kiều Trường Lâm và Trần Tư Bình theo số 1850/2020/QTG từ Cục Bản quyền tác giả."
+}

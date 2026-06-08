@@ -1,0 +1,62 @@
+{
+  "name": "BilaKey CVNSS4.0 Unified Dictionary",
+  "version": "1.2.4-dictionary-consistency",
+  "generatedAt": "2026-06-06T04:05:43.097Z",
+  "converterVersion": "4.1.0-pro",
+  "converterRuleSet": "CVNSS4.0 official formula + 56-rime patch + GI/i reverse fix",
+  "policy": {
+    "strictMode": "Only rule-derived CVNSS/CVSS keys are loaded into VI strict dictionary.",
+    "evkmacro": "evkmacro is merged only when synchronized with official CVNSS4.0 rule conversion; non-canonical macros are stored as compatibility aliases and disabled by default.",
+    "priority": [
+      "EVKMACRO_CANONICAL",
+      "CVNSS_PRIMARY",
+      "CVNSS_FREQ",
+      "CVNSS_ARRAY",
+      "CVSS_PRIMARY",
+      "CVSS_ARRAY",
+      "ROWS_CVNSS"
+    ],
+    "androidRuntime": "StaticDictionary loads cvnss4_unified_primary.tsv first. Candidate strip may use cvnss4_unified_candidates.tsv."
+  },
+  "counts": {
+    "uniqueRawKeys": 89650,
+    "candidateRows": 90789,
+    "conflictKeys": 1130,
+    "compatibilityAliases": 14088,
+    "sourcePairs": {
+      "EVKMACRO": 31715,
+      "CVNSS_PRIMARY": 78091,
+      "CVNSS_ARRAY": 79211,
+      "CVNSS_FREQ": 79211,
+      "CVSS_PRIMARY": 78091,
+      "CVSS_ARRAY": 79211,
+      "ROWS_CVNSS": 79211
+    }
+  },
+  "hashes": {
+    "input": {
+      "rows": "1e4ed29498cab776bee61c5760890d74e766ba2217e0718bec44be40c0fac6d7",
+      "array": "bd66ff43f5fe1ac8f6a46a2592ec69a4c52ec16cb5a0a7cc700fe2766dc95973",
+      "freq": "1ea7152cc357716cb4da4e92a2d6a1cef22d588a693bbc28fd741bc72f48d971",
+      "primary": "941153190cc9ac7300ca124b1b0087de81227423a8d1b5b5a283af3f8baf0a4f",
+      "cvssArray": "bd66ff43f5fe1ac8f6a46a2592ec69a4c52ec16cb5a0a7cc700fe2766dc95973",
+      "cvssPrimary": "941153190cc9ac7300ca124b1b0087de81227423a8d1b5b5a283af3f8baf0a4f",
+      "words": "b2c5549ee52b6f6922568bba27168e184520bb7e2b484096399c461b4962af07",
+      "evkmacro": "37850fd096048b4006485e1fcea32f07d752052c1b95dcac1ad7a8cbdc6f1378",
+      "officialJs": "490e8abf4d6f1e1e32698ad262e1a83e9b7e7334021e0963f50d13570a11e8bd"
+    },
+    "output": {
+      "cvnss4_unified_primary.tsv": "6fd1d75cd624ecdcc9b3cb6f5079743c83a3f5bef4271d909da8ca34cf528ea7",
+      "cvnss4_unified_candidates.tsv": "8dd6341c2e9e6304a51a2b1cfd802243c6c0dd249d0c12ec154b30e84db9ad2f",
+      "cvnss4_unified_primary.json": "228b63558ad8fb79637f43c2f10cd50def338f9797d19cf9f3a54ea1368429d4",
+      "cvnss4_unified_candidates.json": "d3e088d158539612b32e65591a28e4d1f38183fab397dbe3f1980731728cfbfd",
+      "cvnss4_unified_conflicts.json": "000331e73e3bc4b50822b630b89b8629991364b03a1677d29abe6574f066b8f6",
+      "evkmacro_compat_aliases.tsv": "e82a7b7012cb55cb168ea37677ef92322adeca19d4a48f17448e0f3c758e2cb0"
+    }
+  },
+  "attribution": "Dựa theo quy tắc CVNSS4.0 của hai tác giả Kiều Trường Lâm và Trần Tư Bình theo số 1850/2020/QTG từ Cục Bản quyền tác giả.",
+  "notes": [
+    "Examples from official converter: được -> dush, đước -> dusx.",
+    "Legacy/user spellings such as duocx are not treated as strict CVNSS4.0 unless present as canonical rule-derived pairs."
+  ]
+}

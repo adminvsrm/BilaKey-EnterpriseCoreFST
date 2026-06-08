@@ -1,0 +1,26 @@
+package com.bilakey.engine;
+
+/** R01-R20 rule identifiers mirrored from assets/bilakey_cvnss_rule_core.js. */
+public final class CoreRuleIds {
+    private CoreRuleIds() {}
+    public static final String R01_SHOW_RAW_WHILE_TYPING = "R01_SHOW_RAW_WHILE_TYPING";
+    public static final String R02_SHOW_UNICODE_ONLY_IN_CANDIDATES = "R02_SHOW_UNICODE_ONLY_IN_CANDIDATES";
+    public static final String R03_SPACE_COMMITS_UNICODE = "R03_SPACE_COMMITS_UNICODE";
+    public static final String R04_PUNCTUATION_COMMITS_UNICODE = "R04_PUNCTUATION_COMMITS_UNICODE";
+    public static final String R05_ENTER_COMMITS_OR_ACTION = "R05_ENTER_COMMITS_OR_ACTION";
+    public static final String R06_NEVER_COMMIT_RAW_AND_UNICODE_TOGETHER = "R06_NEVER_COMMIT_RAW_AND_UNICODE_TOGETHER";
+    public static final String R07_COMPOSER_HOLDS_RAW_ONLY = "R07_COMPOSER_HOLDS_RAW_ONLY";
+    public static final String R08_ENGINE_NEVER_TOUCHES_INPUT_CONNECTION = "R08_ENGINE_NEVER_TOUCHES_INPUT_CONNECTION";
+    public static final String R09_COMMIT_IS_TRANSACTION = "R09_COMMIT_IS_TRANSACTION";
+    public static final String R10_LAST_COMMIT_LEDGER_REQUIRED = "R10_LAST_COMMIT_LEDGER_REQUIRED";
+    public static final String R11_BACKSPACE_AFTER_SPACE_TWO_STEP = "R11_BACKSPACE_AFTER_SPACE_TWO_STEP";
+    public static final String R12_LONG_PRESS_BACKSPACE_NO_REOPEN_RAW = "R12_LONG_PRESS_BACKSPACE_NO_REOPEN_RAW";
+    public static final String R13_VI_MODE_CVNSS_ONLY = "R13_VI_MODE_CVNSS_ONLY";
+    public static final String R14_EN_MODE_RAW_ENGLISH_NAMES = "R14_EN_MODE_RAW_ENGLISH_NAMES";
+    public static final String R15_PROTECTED_FIELDS_ARE_RAW_ONLY = "R15_PROTECTED_FIELDS_ARE_RAW_ONLY";
+    public static final String R16_SHIFT_MUST_NOT_BREAK_CVNSS = "R16_SHIFT_MUST_NOT_BREAK_CVNSS";
+    public static final String R17_AUTOCAP_CONTEXT_AWARE = "R17_AUTOCAP_CONTEXT_AWARE";
+    public static final String R18_RANK_CANDIDATES_BY_CVNSS_CONFIDENCE = "R18_RANK_CANDIDATES_BY_CVNSS_CONFIDENCE";
+    public static final String R19_TOUCH_NOISE_DEFENSE = "R19_TOUCH_NOISE_DEFENSE";
+    public static final String R20_INVALIDATE_ON_UNSAFE_SELECTION_CHANGE = "R20_INVALIDATE_ON_UNSAFE_SELECTION_CHANGE";
+}

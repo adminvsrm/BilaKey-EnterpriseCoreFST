@@ -1,0 +1,12 @@
+BilaKey v1.3.0 Enterprise Core FST
+
+Open this folder in Android Studio.
+Run:
+  python3 tools/regression_gate.py
+  python3 tools/build_gate.py
+  python3 tools/enterprise_fst_gate.py
+  python3 tools/test_golden_vectors.py
+  python3 tools/verify_cvnss_corespec.py
+  ./gradlew clean assembleDebug
+
+If gradlew is unavailable, use Android Studio Gradle tool window or system Gradle with Android Gradle Plugin 8.7.3.

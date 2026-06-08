@@ -1,0 +1,60 @@
+{
+  "name": "BilaKey CVNSS4.0 CoreSpec Manifest",
+  "version": "1.2.4-dictionary-consistency",
+  "policy": "CVNSS4.0 Rule Spec is source of truth; dictionary is shared data; JS is reference; Java/Kotlin is Android native; Golden Tests are arbiter; Platform Adapter never changes core logic.",
+  "dictionary_policy": "Strict VI mode loads only rule-derived CVNSS4.0/CVSS pairs from cvnss4_unified_primary.tsv. evkmacro is merged only where synchronized with official CVNSS4.0; non-canonical macro aliases are stored in evkmacro_compat_aliases.tsv and disabled by default.",
+  "official_converter_version": "4.1.0-pro",
+  "official_converter_ruleset": "CVNSS4.0 official formula + 56-rime patch + GI/i reverse fix",
+  "official_examples": {
+    "được": "dush",
+    "đước": "dusx",
+    "chào": "chaol",
+    "chữ": "chuw",
+    "nghĩa": "wias"
+  },
+  "attribution": "Dựa theo quy tắc CVNSS4.0 của hai tác giả Kiều Trường Lâm và Trần Tư Bình theo số 1850/2020/QTG từ Cục Bản quyền tác giả.",
+  "hashes": {
+    "cvnss4_0_converter.pro.v4_1.official.js": "490e8abf4d6f1e1e32698ad262e1a83e9b7e7334021e0963f50d13570a11e8bd",
+    "evkmacro_official.txt": "37850fd096048b4006485e1fcea32f07d752052c1b95dcac1ad7a8cbdc6f1378",
+    "cvnss4_official_pairs.tsv": "504b33ef2a695a8a3ea0bb848add25f33becd1a75f37c8a013832095388529c8",
+    "cvnss4_unified_primary.tsv": "6fd1d75cd624ecdcc9b3cb6f5079743c83a3f5bef4271d909da8ca34cf528ea7",
+    "cvnss4_unified_candidates.tsv": "8dd6341c2e9e6304a51a2b1cfd802243c6c0dd249d0c12ec154b30e84db9ad2f",
+    "cvnss4_unified_primary.json": "228b63558ad8fb79637f43c2f10cd50def338f9797d19cf9f3a54ea1368429d4",
+    "cvnss4_unified_candidates.json": "d3e088d158539612b32e65591a28e4d1f38183fab397dbe3f1980731728cfbfd",
+    "cvnss4_unified_conflicts.json": "000331e73e3bc4b50822b630b89b8629991364b03a1677d29abe6574f066b8f6",
+    "cvnss4_unified_manifest.json": "f45cb7ca282e6b425e1cdca91f956eaab7064b7947974d3993dd6a898e42f90e",
+    "evkmacro_compat_aliases.tsv": "e82a7b7012cb55cb168ea37677ef92322adeca19d4a48f17448e0f3c758e2cb0"
+  },
+  "core_rules": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R20"
+  ],
+  "release_gate": [
+    "raw-composing-only",
+    "unicode-candidates-only-before-boundary",
+    "atomic-commit",
+    "ledger-backspace-two-step",
+    "protected-fields-raw-only",
+    "no-release-raw-input-logs",
+    "unified-dictionary-manifest-pass",
+    "no-legacy-noncanonical-overrides-in-strict-mode"
+  ]
+}

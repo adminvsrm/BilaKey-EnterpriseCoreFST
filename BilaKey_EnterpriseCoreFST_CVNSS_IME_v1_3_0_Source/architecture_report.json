@@ -1,0 +1,652 @@
+{
+  "summary": {
+    "totalFiles": 143,
+    "javaFiles": 79,
+    "classes": 92,
+    "packages": 12,
+    "filesByExtension": {
+      ".gradle": 3,
+      ".properties": 1,
+      ".md": 23,
+      ".txt": 2,
+      ".pro": 1,
+      ".py": 8,
+      ".json": 11,
+      ".xml": 6,
+      ".tsv": 6,
+      ".js": 3,
+      ".java": 79
+    }
+  },
+  "packages": {
+    "com.bilakey.util": {
+      "files": 4,
+      "classes": 4
+    },
+    "com.bilakey.engine": {
+      "files": 13,
+      "classes": 14
+    },
+    "com.bilakey.suggest": {
+      "files": 8,
+      "classes": 8
+    },
+    "com.bilakey.ime": {
+      "files": 8,
+      "classes": 14
+    },
+    "com.bilakey.keyboard": {
+      "files": 8,
+      "classes": 11
+    },
+    "com.bilakey.theme": {
+      "files": 5,
+      "classes": 5
+    },
+    "com.bilakey.settings": {
+      "files": 9,
+      "classes": 9
+    },
+    "com.bilakey.runtime": {
+      "files": 7,
+      "classes": 10
+    },
+    "com.bilakey.linguistic": {
+      "files": 8,
+      "classes": 8
+    },
+    "com.bilakey.decision": {
+      "files": 3,
+      "classes": 3
+    },
+    "com.bilakey.output": {
+      "files": 1,
+      "classes": 1
+    },
+    "com.bilakey.engine.fst": {
+      "files": 5,
+      "classes": 5
+    }
+  },
+  "classes": [
+    {
+      "class": "Logger",
+      "kind": "class",
+      "package": "com.bilakey.util",
+      "file": "app/src/main/java/com/bilakey/util/Logger.java"
+    },
+    {
+      "class": "UnicodeUtils",
+      "kind": "class",
+      "package": "com.bilakey.util",
+      "file": "app/src/main/java/com/bilakey/util/UnicodeUtils.java"
+    },
+    {
+      "class": "DeviceProfile",
+      "kind": "class",
+      "package": "com.bilakey.util",
+      "file": "app/src/main/java/com/bilakey/util/DeviceProfile.java"
+    },
+    {
+      "class": "PerformanceMonitor",
+      "kind": "class",
+      "package": "com.bilakey.util",
+      "file": "app/src/main/java/com/bilakey/util/PerformanceMonitor.java"
+    },
+    {
+      "class": "ProtectedTokenDetector",
+      "kind": "class",
+      "package": "com.bilakey.engine",
+      "file": "app/src/main/java/com/bilakey/engine/ProtectedTokenDetector.java"
+    },
+    {
+      "class": "CapitalizationGuard",
+      "kind": "class",
+      "package": "com.bilakey.engine",
+      "file": "app/src/main/java/com/bilakey/engine/CapitalizationGuard.java"
+    },
+    {
+      "class": "CvnssTokenizer",
+      "kind": "class",
+      "package": "com.bilakey.engine",
+      "file": "app/src/main/java/com/bilakey/engine/CvnssTokenizer.java"
+    },
+    {
+      "class": "VietnameseSyllableValidator",
+      "kind": "class",
+      "package": "com.bilakey.engine",
+      "file": "app/src/main/java/com/bilakey/engine/VietnameseSyllableValidator.java"
+    },
+    {
+      "class": "CvnssRuleTable",
+      "kind": "class",
+      "package": "com.bilakey.engine",
+      "file": "app/src/main/java/com/bilakey/engine/CvnssRuleTable.java"
+    },
+    {
+      "class": "CvnssOneWayConverter",
+      "kind": "class",
+      "package": "com.bilakey.engine",
+      "file": "app/src/main/java/com/bilakey/engine/CvnssOneWayConverter.java"
+    },
+    {
+      "class": "ConversionResult",
+      "kind": "class",
+      "package": "com.bilakey.engine",
+      "file": "app/src/main/java/com/bilakey/engine/ConversionResult.java"
+    },
+    {
+      "class": "EnglishNameGuard",
+      "kind": "class",
+      "package": "com.bilakey.engine",
+      "file": "app/src/main/java/com/bilakey/engine/EnglishNameGuard.java"
+    },
+    {
+      "class": "CoreRuleIds",
+      "kind": "class",
+      "package": "com.bilakey.engine",
+      "file": "app/src/main/java/com/bilakey/engine/CoreRuleIds.java"
+    },
+    {
+      "class": "TelexVniCompatEngine",
+      "kind": "class",
+      "package": "com.bilakey.engine",
+      "file": "app/src/main/java/com/bilakey/engine/TelexVniCompatEngine.java"
+    },
+    {
+      "class": "ConversionTrace",
+      "kind": "class",
+      "package": "com.bilakey.engine",
+      "file": "app/src/main/java/com/bilakey/engine/ConversionTrace.java"
+    },
+    {
+      "class": "RuleSpecVersion",
+      "kind": "class",
+      "package": "com.bilakey.engine",
+      "file": "app/src/main/java/com/bilakey/engine/RuleSpecVersion.java"
+    },
+    {
+      "class": "CvnssStrictPipeline",
+      "kind": "class",
+      "package": "com.bilakey.engine",
+      "file": "app/src/main/java/com/bilakey/engine/CvnssStrictPipeline.java"
+    },
+    {
+      "class": "Decision",
+      "kind": "enum",
+      "package": "com.bilakey.engine",
+      "file": "app/src/main/java/com/bilakey/engine/CvnssStrictPipeline.java"
+    },
+    {
+      "class": "Candidate",
+      "kind": "class",
+      "package": "com.bilakey.suggest",
+      "file": "app/src/main/java/com/bilakey/suggest/Candidate.java"
+    },
+    {
+      "class": "StaticDictionary",
+      "kind": "class",
+      "package": "com.bilakey.suggest",
+      "file": "app/src/main/java/com/bilakey/suggest/StaticDictionary.java"
+    },
+    {
+      "class": "UserDictionary",
+      "kind": "class",
+      "package": "com.bilakey.suggest",
+      "file": "app/src/main/java/com/bilakey/suggest/UserDictionary.java"
+    },
+    {
+      "class": "MarkovScorer",
+      "kind": "class",
+      "package": "com.bilakey.suggest",
+      "file": "app/src/main/java/com/bilakey/suggest/MarkovScorer.java"
+    },
+    {
+      "class": "CandidateRanker",
+      "kind": "class",
+      "package": "com.bilakey.suggest",
+      "file": "app/src/main/java/com/bilakey/suggest/CandidateRanker.java"
+    },
+    {
+      "class": "CandidateRouter",
+      "kind": "class",
+      "package": "com.bilakey.suggest",
+      "file": "app/src/main/java/com/bilakey/suggest/CandidateRouter.java"
+    },
+    {
+      "class": "ContextScorer",
+      "kind": "class",
+      "package": "com.bilakey.suggest",
+      "file": "app/src/main/java/com/bilakey/suggest/ContextScorer.java"
+    },
+    {
+      "class": "SuggestionStripController",
+      "kind": "class",
+      "package": "com.bilakey.suggest",
+      "file": "app/src/main/java/com/bilakey/suggest/SuggestionStripController.java"
+    },
+    {
+      "class": "BilaKeyStateMachine",
+      "kind": "class",
+      "package": "com.bilakey.ime",
+      "file": "app/src/main/java/com/bilakey/ime/BilaKeyStateMachine.java"
+    },
+    {
+      "class": "InputMode",
+      "kind": "enum",
+      "package": "com.bilakey.ime",
+      "file": "app/src/main/java/com/bilakey/ime/BilaKeyStateMachine.java"
+    },
+    {
+      "class": "ShiftState",
+      "kind": "enum",
+      "package": "com.bilakey.ime",
+      "file": "app/src/main/java/com/bilakey/ime/BilaKeyStateMachine.java"
+    },
+    {
+      "class": "ImeState",
+      "kind": "enum",
+      "package": "com.bilakey.ime",
+      "file": "app/src/main/java/com/bilakey/ime/BilaKeyStateMachine.java"
+    },
+    {
+      "class": "BilaKeyInputConnectionManager",
+      "kind": "class",
+      "package": "com.bilakey.ime",
+      "file": "app/src/main/java/com/bilakey/ime/BilaKeyInputConnectionManager.java"
+    },
+    {
+      "class": "BilaKeyCommitController",
+      "kind": "class",
+      "package": "com.bilakey.ime",
+      "file": "app/src/main/java/com/bilakey/ime/BilaKeyCommitController.java"
+    },
+    {
+      "class": "SuggestionSink",
+      "kind": "interface",
+      "package": "com.bilakey.ime",
+      "file": "app/src/main/java/com/bilakey/ime/BilaKeyCommitController.java"
+    },
+    {
+      "class": "BilaKeyBackspaceController",
+      "kind": "class",
+      "package": "com.bilakey.ime",
+      "file": "app/src/main/java/com/bilakey/ime/BilaKeyBackspaceController.java"
+    },
+    {
+      "class": "BilaKeyInputLogic",
+      "kind": "class",
+      "package": "com.bilakey.ime",
+      "file": "app/src/main/java/com/bilakey/ime/BilaKeyInputLogic.java"
+    },
+    {
+      "class": "BilaKeyImeService",
+      "kind": "class",
+      "package": "com.bilakey.ime",
+      "file": "app/src/main/java/com/bilakey/ime/BilaKeyImeService.java"
+    },
+    {
+      "class": "BilaKeyComposer",
+      "kind": "class",
+      "package": "com.bilakey.ime",
+      "file": "app/src/main/java/com/bilakey/ime/BilaKeyComposer.java"
+    },
+    {
+      "class": "TokenType",
+      "kind": "enum",
+      "package": "com.bilakey.ime",
+      "file": "app/src/main/java/com/bilakey/ime/BilaKeyComposer.java"
+    },
+    {
+      "class": "LastCommitLedger",
+      "kind": "class",
+      "package": "com.bilakey.ime",
+      "file": "app/src/main/java/com/bilakey/ime/LastCommitLedger.java"
+    },
+    {
+      "class": "Status",
+      "kind": "enum",
+      "package": "com.bilakey.ime",
+      "file": "app/src/main/java/com/bilakey/ime/LastCommitLedger.java"
+    },
+    {
+      "class": "BilaKeyKey",
+      "kind": "class",
+      "package": "com.bilakey.keyboard",
+      "file": "app/src/main/java/com/bilakey/keyboard/BilaKeyKey.java"
+    },
+    {
+      "class": "Type",
+      "kind": "enum",
+      "package": "com.bilakey.keyboard",
+      "file": "app/src/main/java/com/bilakey/keyboard/BilaKeyKey.java"
+    },
+    {
+      "class": "BilaKeySafeInsets",
+      "kind": "class",
+      "package": "com.bilakey.keyboard",
+      "file": "app/src/main/java/com/bilakey/keyboard/BilaKeySafeInsets.java"
+    },
+    {
+      "class": "BilaKeyLayoutEngine",
+      "kind": "class",
+      "package": "com.bilakey.keyboard",
+      "file": "app/src/main/java/com/bilakey/keyboard/BilaKeyLayoutEngine.java"
+    },
+    {
+      "class": "BilaKeyCanvasRenderer",
+      "kind": "class",
+      "package": "com.bilakey.keyboard",
+      "file": "app/src/main/java/com/bilakey/keyboard/BilaKeyCanvasRenderer.java"
+    },
+    {
+      "class": "BilaKeyTouchProcessor",
+      "kind": "class",
+      "package": "com.bilakey.keyboard",
+      "file": "app/src/main/java/com/bilakey/keyboard/BilaKeyTouchProcessor.java"
+    },
+    {
+      "class": "Listener",
+      "kind": "interface",
+      "package": "com.bilakey.keyboard",
+      "file": "app/src/main/java/com/bilakey/keyboard/BilaKeyTouchProcessor.java"
+    },
+    {
+      "class": "BilaKeyKeyboardView",
+      "kind": "class",
+      "package": "com.bilakey.keyboard",
+      "file": "app/src/main/java/com/bilakey/keyboard/BilaKeyKeyboardView.java"
+    },
+    {
+      "class": "Listener",
+      "kind": "interface",
+      "package": "com.bilakey.keyboard",
+      "file": "app/src/main/java/com/bilakey/keyboard/BilaKeyKeyboardView.java"
+    },
+    {
+      "class": "BilaKeyGestureProcessor",
+      "kind": "class",
+      "package": "com.bilakey.keyboard",
+      "file": "app/src/main/java/com/bilakey/keyboard/BilaKeyGestureProcessor.java"
+    },
+    {
+      "class": "BilaKeySuggestionStripView",
+      "kind": "class",
+      "package": "com.bilakey.keyboard",
+      "file": "app/src/main/java/com/bilakey/keyboard/BilaKeySuggestionStripView.java"
+    },
+    {
+      "class": "ThemeModel",
+      "kind": "class",
+      "package": "com.bilakey.theme",
+      "file": "app/src/main/java/com/bilakey/theme/ThemeModel.java"
+    },
+    {
+      "class": "BuiltinThemes",
+      "kind": "class",
+      "package": "com.bilakey.theme",
+      "file": "app/src/main/java/com/bilakey/theme/BuiltinThemes.java"
+    },
+    {
+      "class": "ThemeManager",
+      "kind": "class",
+      "package": "com.bilakey.theme",
+      "file": "app/src/main/java/com/bilakey/theme/ThemeManager.java"
+    },
+    {
+      "class": "ThemePreviewView",
+      "kind": "class",
+      "package": "com.bilakey.theme",
+      "file": "app/src/main/java/com/bilakey/theme/ThemePreviewView.java"
+    },
+    {
+      "class": "ThemeStorage",
+      "kind": "class",
+      "package": "com.bilakey.theme",
+      "file": "app/src/main/java/com/bilakey/theme/ThemeStorage.java"
+    },
+    {
+      "class": "MainActivity",
+      "kind": "class",
+      "package": "com.bilakey.settings",
+      "file": "app/src/main/java/com/bilakey/settings/MainActivity.java"
+    },
+    {
+      "class": "SettingsActivity",
+      "kind": "class",
+      "package": "com.bilakey.settings",
+      "file": "app/src/main/java/com/bilakey/settings/SettingsActivity.java"
+    },
+    {
+      "class": "AboutActivity",
+      "kind": "class",
+      "package": "com.bilakey.settings",
+      "file": "app/src/main/java/com/bilakey/settings/AboutActivity.java"
+    },
+    {
+      "class": "PrivacyActivity",
+      "kind": "class",
+      "package": "com.bilakey.settings",
+      "file": "app/src/main/java/com/bilakey/settings/PrivacyActivity.java"
+    },
+    {
+      "class": "InputSettingsFragment",
+      "kind": "class",
+      "package": "com.bilakey.settings",
+      "file": "app/src/main/java/com/bilakey/settings/InputSettingsFragment.java"
+    },
+    {
+      "class": "KeyboardSettingsFragment",
+      "kind": "class",
+      "package": "com.bilakey.settings",
+      "file": "app/src/main/java/com/bilakey/settings/KeyboardSettingsFragment.java"
+    },
+    {
+      "class": "SuggestionSettingsFragment",
+      "kind": "class",
+      "package": "com.bilakey.settings",
+      "file": "app/src/main/java/com/bilakey/settings/SuggestionSettingsFragment.java"
+    },
+    {
+      "class": "AppearanceSettingsFragment",
+      "kind": "class",
+      "package": "com.bilakey.settings",
+      "file": "app/src/main/java/com/bilakey/settings/AppearanceSettingsFragment.java"
+    },
+    {
+      "class": "PrivacySettingsFragment",
+      "kind": "class",
+      "package": "com.bilakey.settings",
+      "file": "app/src/main/java/com/bilakey/settings/PrivacySettingsFragment.java"
+    },
+    {
+      "class": "BilaKeyEvent",
+      "kind": "class",
+      "package": "com.bilakey.runtime",
+      "file": "app/src/main/java/com/bilakey/runtime/BilaKeyEvent.java"
+    },
+    {
+      "class": "Type",
+      "kind": "enum",
+      "package": "com.bilakey.runtime",
+      "file": "app/src/main/java/com/bilakey/runtime/BilaKeyEvent.java"
+    },
+    {
+      "class": "EventBus",
+      "kind": "class",
+      "package": "com.bilakey.runtime",
+      "file": "app/src/main/java/com/bilakey/runtime/EventBus.java"
+    },
+    {
+      "class": "Subscriber",
+      "kind": "interface",
+      "package": "com.bilakey.runtime",
+      "file": "app/src/main/java/com/bilakey/runtime/EventBus.java"
+    },
+    {
+      "class": "StateManager",
+      "kind": "class",
+      "package": "com.bilakey.runtime",
+      "file": "app/src/main/java/com/bilakey/runtime/StateManager.java"
+    },
+    {
+      "class": "TransactionManager",
+      "kind": "class",
+      "package": "com.bilakey.runtime",
+      "file": "app/src/main/java/com/bilakey/runtime/TransactionManager.java"
+    },
+    {
+      "class": "Body",
+      "kind": "interface",
+      "package": "com.bilakey.runtime",
+      "file": "app/src/main/java/com/bilakey/runtime/TransactionManager.java"
+    },
+    {
+      "class": "JobScheduler",
+      "kind": "class",
+      "package": "com.bilakey.runtime",
+      "file": "app/src/main/java/com/bilakey/runtime/JobScheduler.java"
+    },
+    {
+      "class": "MemoryManager",
+      "kind": "class",
+      "package": "com.bilakey.runtime",
+      "file": "app/src/main/java/com/bilakey/runtime/MemoryManager.java"
+    },
+    {
+      "class": "Telemetry",
+      "kind": "class",
+      "package": "com.bilakey.runtime",
+      "file": "app/src/main/java/com/bilakey/runtime/Telemetry.java"
+    },
+    {
+      "class": "SpatialProbabilityMatrix",
+      "kind": "class",
+      "package": "com.bilakey.linguistic",
+      "file": "app/src/main/java/com/bilakey/linguistic/SpatialProbabilityMatrix.java"
+    },
+    {
+      "class": "TouchEngine",
+      "kind": "class",
+      "package": "com.bilakey.linguistic",
+      "file": "app/src/main/java/com/bilakey/linguistic/TouchEngine.java"
+    },
+    {
+      "class": "CvnssSyllableTrace",
+      "kind": "class",
+      "package": "com.bilakey.linguistic",
+      "file": "app/src/main/java/com/bilakey/linguistic/CvnssSyllableTrace.java"
+    },
+    {
+      "class": "CvnssParser",
+      "kind": "class",
+      "package": "com.bilakey.linguistic",
+      "file": "app/src/main/java/com/bilakey/linguistic/CvnssParser.java"
+    },
+    {
+      "class": "RecoveryEngine",
+      "kind": "class",
+      "package": "com.bilakey.linguistic",
+      "file": "app/src/main/java/com/bilakey/linguistic/RecoveryEngine.java"
+    },
+    {
+      "class": "GraphSearchEngine",
+      "kind": "class",
+      "package": "com.bilakey.linguistic",
+      "file": "app/src/main/java/com/bilakey/linguistic/GraphSearchEngine.java"
+    },
+    {
+      "class": "ContextSearchEngine",
+      "kind": "class",
+      "package": "com.bilakey.linguistic",
+      "file": "app/src/main/java/com/bilakey/linguistic/ContextSearchEngine.java"
+    },
+    {
+      "class": "ParallelSearchCoordinator",
+      "kind": "class",
+      "package": "com.bilakey.linguistic",
+      "file": "app/src/main/java/com/bilakey/linguistic/ParallelSearchCoordinator.java"
+    },
+    {
+      "class": "CandidateFusionEngine",
+      "kind": "class",
+      "package": "com.bilakey.decision",
+      "file": "app/src/main/java/com/bilakey/decision/CandidateFusionEngine.java"
+    },
+    {
+      "class": "ScoringEngine",
+      "kind": "class",
+      "package": "com.bilakey.decision",
+      "file": "app/src/main/java/com/bilakey/decision/ScoringEngine.java"
+    },
+    {
+      "class": "RankingEngine",
+      "kind": "class",
+      "package": "com.bilakey.decision",
+      "file": "app/src/main/java/com/bilakey/decision/RankingEngine.java"
+    },
+    {
+      "class": "SafeCommitLayer",
+      "kind": "class",
+      "package": "com.bilakey.output",
+      "file": "app/src/main/java/com/bilakey/output/SafeCommitLayer.java"
+    },
+    {
+      "class": "FstCandidate",
+      "kind": "class",
+      "package": "com.bilakey.engine.fst",
+      "file": "app/src/main/java/com/bilakey/engine/fst/FstCandidate.java"
+    },
+    {
+      "class": "FstNode",
+      "kind": "class",
+      "package": "com.bilakey.engine.fst",
+      "file": "app/src/main/java/com/bilakey/engine/fst/FstNode.java"
+    },
+    {
+      "class": "FstLookupResult",
+      "kind": "class",
+      "package": "com.bilakey.engine.fst",
+      "file": "app/src/main/java/com/bilakey/engine/fst/FstLookupResult.java"
+    },
+    {
+      "class": "CvnssFstCompiler",
+      "kind": "class",
+      "package": "com.bilakey.engine.fst",
+      "file": "app/src/main/java/com/bilakey/engine/fst/CvnssFstCompiler.java"
+    },
+    {
+      "class": "CvnssFstRuntime",
+      "kind": "class",
+      "package": "com.bilakey.engine.fst",
+      "file": "app/src/main/java/com/bilakey/engine/fst/CvnssFstRuntime.java"
+    }
+  ],
+  "inputConnectionUsages": [
+    "app/src/main/java/com/bilakey/ime/BilaKeyInputConnectionManager.java",
+    "app/src/main/java/com/bilakey/ime/BilaKeyCommitController.java",
+    "app/src/main/java/com/bilakey/output/SafeCommitLayer.java"
+  ],
+  "assets": [
+    "app/src/main/assets/bilakey_universal_pairs.tsv",
+    "app/src/main/assets/bilakey_formula_code_to_cqn.tsv",
+    "app/src/main/assets/bilakey_core_universal.js",
+    "app/src/main/assets/bilakey_words.json",
+    "app/src/main/assets/bilakey_cvnss_to_cqn.freq.json",
+    "app/src/main/assets/bilakey_cvnss_to_cqn.primary.json",
+    "app/src/main/assets/dictionary_manifest.json",
+    "app/src/main/assets/dictionary_schema.md",
+    "app/src/main/assets/bilakey_cvnss_rule_core.js",
+    "app/src/main/assets/cvnss4_0_converter.pro.v4_1.official.js",
+    "app/src/main/assets/evkmacro_official.txt",
+    "app/src/main/assets/cvnss4_official_pairs.tsv",
+    "app/src/main/assets/cvnss_rule_manifest.json",
+    "app/src/main/assets/cvnss4_unified_candidates.json",
+    "app/src/main/assets/cvnss4_unified_candidates.tsv",
+    "app/src/main/assets/cvnss4_unified_conflicts.json",
+    "app/src/main/assets/cvnss4_unified_manifest.json",
+    "app/src/main/assets/cvnss4_unified_primary.json",
+    "app/src/main/assets/cvnss4_unified_primary.tsv",
+    "app/src/main/assets/evkmacro_compat_aliases.tsv"
+  ]
+}

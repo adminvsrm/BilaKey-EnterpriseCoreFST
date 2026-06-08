@@ -1,0 +1,135 @@
+[
+  {
+    "id": "CVNSS_001",
+    "mode": "VI",
+    "raw": "dusx",
+    "expected": "đước",
+    "boundary": "SPACE",
+    "rules": [
+      "R01",
+      "R02",
+      "R03",
+      "R06"
+    ],
+    "officialCanonical": "đước -> dusx"
+  },
+  {
+    "id": "CVNSS_002",
+    "mode": "VI",
+    "raw": "dush",
+    "expected": "được",
+    "boundary": "SPACE",
+    "rules": [
+      "R01",
+      "R02",
+      "R03",
+      "R06"
+    ],
+    "officialCanonical": "được -> dush"
+  },
+  {
+    "id": "CVNSS_003",
+    "mode": "VI",
+    "raw": "chaol",
+    "expected": "chào",
+    "boundary": "SPACE",
+    "rules": [
+      "R01",
+      "R02",
+      "R03",
+      "R06"
+    ]
+  },
+  {
+    "id": "CVNSS_004",
+    "mode": "VI",
+    "raw": "banr",
+    "expected": "bạn",
+    "boundary": "SPACE",
+    "rules": [
+      "R01",
+      "R02",
+      "R03",
+      "R06"
+    ]
+  },
+  {
+    "id": "CVNSS_005",
+    "mode": "VI",
+    "raw": "chuw",
+    "expected": "chữ",
+    "boundary": "SPACE",
+    "rules": [
+      "R01",
+      "R02",
+      "R03",
+      "R06"
+    ]
+  },
+  {
+    "id": "CVNSS_006",
+    "mode": "VI",
+    "raw": "wias",
+    "expected": "nghĩa",
+    "boundary": "SPACE",
+    "rules": [
+      "R01",
+      "R02",
+      "R03",
+      "R06"
+    ]
+  },
+  {
+    "id": "CVNSS_007",
+    "mode": "VI",
+    "raw": "Chaol",
+    "expected": "Chào",
+    "boundary": "SPACE",
+    "rules": [
+      "R16",
+      "R17"
+    ]
+  },
+  {
+    "id": "PROTECT_001",
+    "mode": "EN",
+    "raw": "Samsung",
+    "expected": "Samsung",
+    "boundary": "SPACE",
+    "rules": [
+      "R14"
+    ]
+  },
+  {
+    "id": "PROTECT_002",
+    "mode": "PROTECTED",
+    "raw": "long@example.com",
+    "expected": "long@example.com",
+    "boundary": "DIRECT",
+    "rules": [
+      "R15"
+    ]
+  },
+  {
+    "id": "PROTECT_003",
+    "mode": "PROTECTED",
+    "raw": "https://google.com",
+    "expected": "https://google.com",
+    "boundary": "DIRECT",
+    "rules": [
+      "R15"
+    ]
+  },
+  {
+    "id": "ALIAS_001",
+    "mode": "VI_STRICT",
+    "raw": "duocx",
+    "expected": "duocx",
+    "boundary": "SPACE",
+    "rules": [
+      "R13",
+      "R18"
+    ],
+    "note": "duocx is not canonical CVNSS4.0 for đước; strict dictionary uses dusx. Legacy alias belongs to compatibility layer only."
+  }
+]

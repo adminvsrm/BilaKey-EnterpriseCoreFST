@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">BilaKey</string>
+    <string name="ime_name">BilaKey</string>
+    <string name="subtype_vi">Tiếng Việt - BilaKey CVNSS4.0</string>
+    <string name="bilakey_slogan">Gõ nhanh CVNSS4.0, xuất chuẩn tiếng Việt.</string>
+    <string name="bilakey_credit">Dựa theo quy tắc CVNSS4.0 của hai tác giả Kiều Trường Lâm và Trần Tư Bình theo số 1850/2020/QTG từ Cục Bản quyền tác giả.</string>
+    <string name="bilakey_privacy">Bộ gõ này không thu thập bất cứ thông tin nào của người dùng, quyền riêng tư của bạn là trên hết.</string>
+    <string name="bilakey_version">BilaKey 1.3.0 Enterprise Core FST</string>
+</resources>
