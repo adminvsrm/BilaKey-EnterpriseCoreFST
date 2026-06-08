@@ -14,7 +14,8 @@ public final class CandidateRanker {
 
     private double weightedScore(Candidate c) {
         double score = c.score;
-        if ("DICTIONARY".equals(c.source)) score += 100.0;
+        if ("FST_STRICT".equals(c.source)) score += 120.0;
+        else if ("DICTIONARY".equals(c.source)) score += 100.0;
         else if ("FORMULA_FALLBACK".equals(c.source)) score += 80.0;
         else if ("DICTIONARY_PREFIX".equals(c.source)) score += 50.0;
         else if ("RAW_SAFE".equals(c.source)) score -= 5.0;
