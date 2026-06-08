@@ -1,6 +1,6 @@
 {
   "name": "BilaKey CVNSS4.0 CoreSpec Manifest",
-  "version": "1.2.4-dictionary-consistency",
+  "version": "1.3.1-enterprise-stabilization",
   "policy": "CVNSS4.0 Rule Spec is source of truth; dictionary is shared data; JS is reference; Java/Kotlin is Android native; Golden Tests are arbiter; Platform Adapter never changes core logic.",
   "dictionary_policy": "Strict VI mode loads only rule-derived CVNSS4.0/CVSS pairs from cvnss4_unified_primary.tsv. evkmacro is merged only where synchronized with official CVNSS4.0; non-canonical macro aliases are stored in evkmacro_compat_aliases.tsv and disabled by default.",
   "official_converter_version": "4.1.0-pro",
@@ -15,7 +15,7 @@
   "attribution": "Dựa theo quy tắc CVNSS4.0 của hai tác giả Kiều Trường Lâm và Trần Tư Bình theo số 1850/2020/QTG từ Cục Bản quyền tác giả.",
   "hashes": {
     "cvnss4_0_converter.pro.v4_1.official.js": "490e8abf4d6f1e1e32698ad262e1a83e9b7e7334021e0963f50d13570a11e8bd",
-    "evkmacro_official.txt": "37850fd096048b4006485e1fcea32f07d752052c1b95dcac1ad7a8cbdc6f1378",
+    "evkmacro_official.txt": "b9b85abfd35dbc6adc7be1bde053abd9cae36b77ec3a9bb88da52ad98e099f8f",
     "cvnss4_official_pairs.tsv": "504b33ef2a695a8a3ea0bb848add25f33becd1a75f37c8a013832095388529c8",
     "cvnss4_unified_primary.tsv": "6fd1d75cd624ecdcc9b3cb6f5079743c83a3f5bef4271d909da8ca34cf528ea7",
     "cvnss4_unified_candidates.tsv": "8dd6341c2e9e6304a51a2b1cfd802243c6c0dd249d0c12ec154b30e84db9ad2f",

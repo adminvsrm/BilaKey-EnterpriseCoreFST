@@ -4,6 +4,7 @@ import java.util.Arrays;
 import java.util.HashSet;
 import java.util.Locale;
 import java.util.Set;
+import java.util.regex.Pattern;
 
 /**
  * Conservative guard for English words, brand names and proper nouns.
@@ -16,6 +17,7 @@ public final class EnglishNameGuard {
             "messenger", "youtube", "tiktok", "iphone", "apple", "pixel", "oppo",
             "xiaomi", "long", "bilakey", "cvnss"
     ));
+    private static final Pattern VOWEL_PATTERN = Pattern.compile(".*[aeiouy].*");
 
     private EnglishNameGuard() {}
 
@@ -45,7 +47,7 @@ public final class EnglishNameGuard {
         if (s.endsWith("cx") || s.endsWith("cj") || s.endsWith("cr")) return true;
         char last = s.charAt(s.length() - 1);
         String toneOrRime = "lzsjrbdqgfxkvwhyop";
-        if (toneOrRime.indexOf(last) >= 0 && s.matches(".*[aeiouy].*")) return true;
+        if (toneOrRime.indexOf(last) >= 0 && VOWEL_PATTERN.matcher(s).matches()) return true;
         return s.startsWith("w") || s.startsWith("q") || s.startsWith("j") || s.startsWith("z");
     }
 }

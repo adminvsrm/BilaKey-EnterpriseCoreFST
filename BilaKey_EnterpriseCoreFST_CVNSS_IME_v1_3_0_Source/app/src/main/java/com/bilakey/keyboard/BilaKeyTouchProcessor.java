@@ -15,6 +15,7 @@ public final class BilaKeyTouchProcessor {
     private static final float MOVE_CANCEL_PX = 22f;
     private static final float HITBOX_SHRINK_PX = 2.5f;
     private static final float EDGE_GESTURE_GUARD_PX = 4f;
+    private final RectF tempRect = new RectF();
     private int activePointerId = -1;
     private BilaKeyKey downKey;
     private float downX, downY;
@@ -73,9 +74,9 @@ public final class BilaKeyTouchProcessor {
         if (key.type == BilaKeyKey.Type.SPACE || key.type == BilaKeyKey.Type.BACKSPACE || key.type == BilaKeyKey.Type.SHIFT) {
             return key.contains(x, y);
         }
-        RectF r = new RectF(key.bounds);
-        r.inset(Math.min(HITBOX_SHRINK_PX, r.width() / 8f), Math.min(HITBOX_SHRINK_PX, r.height() / 8f));
-        return r.contains(x, y);
+        tempRect.set(key.bounds);
+        tempRect.inset(Math.min(HITBOX_SHRINK_PX, tempRect.width() / 8f), Math.min(HITBOX_SHRINK_PX, tempRect.height() / 8f));
+        return tempRect.contains(x, y);
     }
 
     private BilaKeyKey find(List<BilaKeyKey> keys, float x, float y) {

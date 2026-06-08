@@ -9,6 +9,7 @@ import java.util.List;
 public final class BilaKeyCanvasRenderer {
     private final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
     private final Paint text = new Paint(Paint.ANTI_ALIAS_FLAG);
+    private final Paint.FontMetrics fm = new Paint.FontMetrics();
 
     public void draw(Canvas canvas, List<BilaKeyKey> keys, ThemeModel theme) {
         canvas.drawColor(theme.background);
@@ -21,7 +22,7 @@ public final class BilaKeyCanvasRenderer {
         text.setColor(theme.textColor);
         text.setTextAlign(Paint.Align.CENTER);
         text.setTextSize(k.type == BilaKeyKey.Type.SPACE ? 30f : (k.type == BilaKeyKey.Type.SUGGESTION ? 31f : 35f));
-        Paint.FontMetrics fm = text.getFontMetrics();
+        text.getFontMetrics(fm);
         float cy = b.centerY() - (fm.ascent + fm.descent) / 2f;
         c.drawText(k.label, b.centerX(), cy, text);
     }
