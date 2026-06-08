@@ -1,0 +1,20 @@
+BilaKey — Open-Source Android Vietnamese Input Method
+=====================================================
+
+Copyright 2024-2026 Long Ngo and contributors.
+Licensed under the Apache License, Version 2.0.
+
+CVNSS4.0 Attribution
+---------------------
+CVNSS4.0 (Chu Viet Nhanh So So 4.0) is credited to:
+  Kieu Truong Lam and Tran Tu Binh
+  Certificate No. 1850/2020/QTG, dated 25/03/2020
+  Issued by the Copyright Office of Vietnam
+
+BilaKey is an independent open-source Android IME project that implements
+CVNSS4.0 input methodology. It does not include proprietary code from any
+closed-source Vietnamese keyboard application.
+
+Android and Google are trademarks of Google LLC.
+Samsung is a trademark of Samsung Electronics Co., Ltd.
+All other trademarks are the property of their respective owners.

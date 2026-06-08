@@ -1,6 +1,6 @@
 {
   "name": "BilaKey CVNSS4.0 CoreSpec Manifest",
-  "version": "1.3.1-enterprise-stabilization",
+  "version": "1.4.0-open-core",
   "policy": "CVNSS4.0 Rule Spec is source of truth; dictionary is shared data; JS is reference; Java/Kotlin is Android native; Golden Tests are arbiter; Platform Adapter never changes core logic.",
   "dictionary_policy": "Strict VI mode loads only rule-derived CVNSS4.0/CVSS pairs from cvnss4_unified_primary.tsv. evkmacro is merged only where synchronized with official CVNSS4.0; non-canonical macro aliases are stored in evkmacro_compat_aliases.tsv and disabled by default.",
   "official_converter_version": "4.1.0-pro",

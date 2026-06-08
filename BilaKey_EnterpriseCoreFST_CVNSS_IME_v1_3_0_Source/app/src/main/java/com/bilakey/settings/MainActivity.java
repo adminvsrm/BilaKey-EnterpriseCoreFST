@@ -24,7 +24,7 @@ public class MainActivity extends Activity {
         root.addView(title);
 
         TextView body = new TextView(this);
-        body.setText("Gõ nhanh CVNSS4.0, xuất chuẩn tiếng Việt.\n\nPhiên bản: BilaKey 1.3.1 Enterprise Core FST\n\nDựa theo quy tắc CVNSS4.0 của hai tác giả Kiều Trường Lâm và Trần Tư Bình theo số 1850/2020/QTG từ Cục Bản quyền tác giả.\n\nBộ gõ này không thu thập bất cứ thông tin nào của người dùng, quyền riêng tư của bạn là trên hết.");
+        body.setText("Gõ nhanh CVNSS4.0, xuất chuẩn tiếng Việt.\n\nPhiên bản: BilaKey 1.4.0 Open Core\n\nDựa theo quy tắc CVNSS4.0 của hai tác giả Kiều Trường Lâm và Trần Tư Bình theo số 1850/2020/QTG từ Cục Bản quyền tác giả.\n\nBộ gõ này không thu thập bất cứ thông tin nào của người dùng, quyền riêng tư của bạn là trên hết.");
         body.setTextSize(16);
         body.setPadding(0, 16, 0, 24);
         root.addView(body);
